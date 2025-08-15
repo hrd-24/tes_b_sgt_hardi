@@ -35,7 +35,7 @@ class _ProductCardState extends State<ProductCard> {
             children: [
               ClipRRect(
                 borderRadius: BorderRadius.circular(16),
-                child: Image.network(
+                child: Image.asset(
                   widget.image,
                   height: 180,
                   width: double.infinity,

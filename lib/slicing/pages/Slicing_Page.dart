@@ -49,9 +49,7 @@ class HomePage extends StatelessWidget {
                   ),
                   const CircleAvatar(
                     radius: 22,
-                    backgroundImage: NetworkImage(
-                      "https://randomuser.me/api/portraits/men/32.jpg",
-                    ),
+                    backgroundImage: AssetImage("assets/images/Profile.png"),
                   ),
                 ],
               ),
@@ -84,10 +82,14 @@ class HomePage extends StatelessWidget {
                     height: 50,
                     width: 50,
                     decoration: BoxDecoration(
-                      color: Colors.black,
+                      color: Colors.black, // background hitam
                       borderRadius: BorderRadius.circular(12),
                     ),
-                    child: const Icon(Icons.settings, color: Colors.white),
+                    child: const ImageIcon(
+                      AssetImage('assets/icon/MainIcon.png'),
+                      color: Colors.white, // gambar putih
+                      size: 24,
+                    ),
                   ),
                 ],
               ),
@@ -97,13 +99,17 @@ class HomePage extends StatelessWidget {
                 scrollDirection: Axis.horizontal,
                 child: Row(
                   children: [
-                    buildCategoryButton("All Items", Icons.list, true),
+                    CategoryButton(
+                      "All Items",
+                      "assets/icon/category.png",
+                      false,
+                    ),
                     const SizedBox(width: 8),
-                    buildCategoryButton("Dress", Icons.checkroom, false),
+                    CategoryButton("Dress", "assets/icon/Vector.png", false),
                     const SizedBox(width: 8),
-                    buildCategoryButton("T-Shirt", Icons.thirty_fps, false),
+                    CategoryButton("T-Shirt", "assets/icon/tshirt.png", false),
                     const SizedBox(width: 8),
-                    buildCategoryButton("More", Icons.more_horiz, false),
+                    CategoryButton("Jeans", "assets/icon/jeans.png", false),
                   ],
                 ),
               ),
@@ -118,32 +124,28 @@ class HomePage extends StatelessWidget {
                 childAspectRatio: 0.58,
                 children: const [
                   ProductCard(
-                    image:
-                        "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c",
+                    image: "assets/images/Product1.png",
                     title: "Modern Light Clothes",
                     category: "T-Shirt",
                     price: 212.99,
                     rating: 5.0,
                   ),
                   ProductCard(
-                    image:
-                        "https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb",
+                    image: "assets/images/Product2.png",
                     title: "Light Dress Bless",
                     category: "Dress modern",
                     price: 162.99,
                     rating: 5.0,
                   ),
                   ProductCard(
-                    image:
-                        "https://www.hummel.net/on/demandware.static/-/Sites-hummel-master-catalog/default/dw580bbf91/images/model/215119-9001_A.png",
+                    image: "assets/images/Product3.png",
                     title: "Black Leather Jacket",
                     category: "Jacket",
                     price: 199.99,
                     rating: 5.0,
                   ),
                   ProductCard(
-                    image:
-                        "https://cdn.pixabay.com/photo/2024/01/20/01/54/ai-generated-8520248_640.jpg",
+                    image: "assets/images/Product4.png",
                     title: "Yellow Wrap Dress",
                     category: "Dress",
                     price: 189.99,
